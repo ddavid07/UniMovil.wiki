@@ -1,18 +1,29 @@
 # UniMovil
 
-UniMovil es una aplicación para facilitar la movilidad y orientación en el campus de Moncloa de la Universidad Complutense de Madrid.
+<p align="center">
+  <img src="assets/ucm-logo.jpg" alt="Escudo de la Universidad Complutense de Madrid" width="140" />
+</p>
 
-## Repositorio y documentación
+UniMovil facilita la orientación y la movilidad por el Campus de Moncloa de la Universidad Complutense de Madrid. Esta Wiki ofrece enlaces rápidos; la documentación detallada y versionada se mantiene junto al código en el [repositorio principal](https://github.com/ddavid07/UniMovil/tree/main/docs).
 
-- [Repositorio principal](https://github.com/ddavid07/UniMovil)
-- [Índice de documentación](https://github.com/ddavid07/UniMovil/tree/main/docs)
-- [Historias de usuario](https://github.com/ddavid07/UniMovil/tree/main/docs/user-stories)
-- [Product Backlog](https://github.com/ddavid07/UniMovil/blob/main/docs/backlog/product-backlog.md)
-- [Metodología de trabajo](https://github.com/ddavid07/UniMovil/blob/main/docs/methodology/README.md)
-- [Decisiones de arquitectura (ADR)](https://github.com/ddavid07/UniMovil/tree/main/docs/adr)
+## Proyecto y equipo
+
+- [Equipo y proceso](Team-and-Process): participantes, responsabilidades Scrum y flujo de trabajo.
+- [Historias de usuario](https://github.com/ddavid07/UniMovil/tree/main/docs/requirements/user-stories): catálogo vigente y criterios de aceptación.
+- [Enlaces útiles](Useful-Links): documentación del proyecto y recursos de GitHub.
+- [Guía para contribuir](https://github.com/ddavid07/UniMovil/blob/main/CONTRIBUTING.md): estándares, comandos y pull requests.
+
+## Guías de esta Wiki
+
 - [Guía para empezar](Getting-Started)
 - [Resumen del proyecto](Project-Overview)
 - [Flujo de desarrollo](Development-Workflow)
 - [Preguntas frecuentes](FAQ)
 
-La documentación detallada y los materiales del proyecto se mantienen en `docs/` junto al código. Esta Wiki proporciona orientación y enlaces rápidos.
+## Documentación versionada
+
+- [Índice de documentación](https://github.com/ddavid07/UniMovil/blob/main/docs/README.md)
+- [Product Backlog](https://github.com/ddavid07/UniMovil/blob/main/docs/backlog/product-backlog.md)
+- [Metodología y Definition of Done](https://github.com/ddavid07/UniMovil/tree/main/docs/methodology)
+- [Planes y resultados de Sprint](https://github.com/ddavid07/UniMovil/tree/main/docs/iterations)
+- [Decisiones de arquitectura (ADR)](https://github.com/ddavid07/UniMovil/tree/main/docs/adr)
