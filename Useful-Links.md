@@ -8,26 +8,28 @@
 - [Incidencias](https://github.com/ddavid07/UniMovil/issues)
 - [Pull requests](https://github.com/ddavid07/UniMovil/pulls)
 
-## Requisitos y planificación
+## Requisitos, validación y planificación
 
 - [Índice de documentación](https://github.com/ddavid07/UniMovil/blob/main/docs/README.md)
 - [Historias de usuario](https://github.com/ddavid07/UniMovil/tree/main/docs/requirements/user-stories)
 - [Product Backlog](https://github.com/ddavid07/UniMovil/blob/main/docs/backlog/product-backlog.md)
 - [Planes y resultados de Sprint](https://github.com/ddavid07/UniMovil/tree/main/docs/iterations)
-- [Plan de riesgos](https://github.com/ddavid07/UniMovil/blob/main/docs/risks/risk-management-plan.md)
+- [Plan de riesgos (RSGR)](https://github.com/ddavid07/UniMovil/blob/main/docs/risks/risk-management-plan.md)
+- [Matriz de trazabilidad](https://github.com/ddavid07/UniMovil/blob/main/docs/validation/traceability.md)
+- [Resumen de pruebas y guía RTF](https://github.com/ddavid07/UniMovil/blob/main/docs/validation/testing-and-rtf-demo.md)
 
-## Metodología y arquitectura
+## Metodología, memoria y arquitectura
 
 - [Metodología de trabajo](https://github.com/ddavid07/UniMovil/blob/main/docs/methodology/README.md)
 - [Definition of Done](https://github.com/ddavid07/UniMovil/blob/main/docs/methodology/definition-of-done.md)
+- [Memoria del proyecto](https://github.com/ddavid07/UniMovil/blob/main/docs/memory/project-memory.md)
 - [Decisiones de arquitectura (ADR)](https://github.com/ddavid07/UniMovil/tree/main/docs/adr)
 - [Desarrollo local](https://github.com/ddavid07/UniMovil/blob/main/docs/development/README.md)
 - [Fuentes de datos y atribuciones](https://github.com/ddavid07/UniMovil/blob/main/docs/development/data-sources.md)
 
-## Páginas de la Wiki
+## Páginas de esta Wiki
 
-- [Equipo y proceso](Team-and-Process)
-- [Guía para empezar](Getting-Started)
-- [Resumen del proyecto](Project-Overview)
-- [Flujo de desarrollo](Development-Workflow)
-- [Preguntas frecuentes](FAQ)
+- [Página principal](Home) · [Equipo y proceso](Team-and-Process) · [Definición de Terminado](Definición-de-Terminado)
+- [Historias de Usuario](Historias-de-Usuario) · [Product Backlog](Product-Backlog) · [Plan RSGR](Plan-RSGR)
+- [Índice de Sprints](Sprints) · [Pruebas y Calidad](Pruebas) · [Matriz de Trazabilidad](Trazabilidad) · [Memoria](Memoria)
+- [Guía para empezar](Getting-Started) · [Resumen del proyecto](Project-Overview) · [Flujo de desarrollo](Development-Workflow) · [Preguntas frecuentes](FAQ)
