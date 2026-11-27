@@ -7,7 +7,14 @@
 3. Sigue la [guía para contribuir](https://github.com/ddavid07/UniMovil/blob/main/CONTRIBUTING.md) para preparar el entorno y conocer las comprobaciones.
 4. Revisa el [índice de documentación](https://github.com/ddavid07/UniMovil/blob/main/docs), las [historias de usuario](https://github.com/ddavid07/UniMovil/tree/main/docs/requirements/user-stories) y el [Product Backlog](https://github.com/ddavid07/UniMovil/blob/main/docs/backlog/product-backlog.md).
 
-Los requisitos y comandos de desarrollo deben seguir la guía del repositorio. No se deben asumir versiones, servicios o comandos de etapas anteriores del proyecto.
+Los requisitos y comandos de desarrollo deben seguir la guía del repositorio (Node.js `26.13.1`, npm `11.20.0` y Supabase local para cuentas, incidencias y gestión). No se deben asumir versiones, servicios o comandos de etapas anteriores del proyecto.
+
+## Aplicaciones del monorepo
+
+- `apps/mobile`: cliente público Android, iOS y exportación web.
+- `apps/api`: API REST NestJS con OpenAPI, Auth/BFF, gestión de incidencias y auditoría.
+- `apps/admin`: panel administrativo React/Vite separado para cola de incidencias y consulta de auditoría (`npm run admin:dev`).
+- `packages/contracts`: esquemas Zod y reglas compartidas.
 
 ## Antes de contribuir
 

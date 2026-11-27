@@ -26,4 +26,5 @@ UniMovil facilita la orientación y la movilidad por el Campus de Moncloa de la 
 - [Product Backlog](https://github.com/ddavid07/UniMovil/blob/main/docs/backlog/product-backlog.md)
 - [Metodología y Definition of Done](https://github.com/ddavid07/UniMovil/tree/main/docs/methodology)
 - [Planes y resultados de Sprint](https://github.com/ddavid07/UniMovil/tree/main/docs/iterations)
+- [Desarrollo local y panel admin](https://github.com/ddavid07/UniMovil/blob/main/docs/development/README.md)
 - [Decisiones de arquitectura (ADR)](https://github.com/ddavid07/UniMovil/tree/main/docs/adr)

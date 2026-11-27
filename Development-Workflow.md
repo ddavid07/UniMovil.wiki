@@ -13,4 +13,4 @@ La guía completa está en [docs/methodology](https://github.com/ddavid07/UniMov
 
 ## Cambios técnicos y documentación
 
-Mantén la documentación versionada en `docs/` junto al código. Registra decisiones arquitectónicas relevantes en [docs/adr](https://github.com/ddavid07/UniMovil/tree/main/docs/adr). Sigue la [guía para contribuir](https://github.com/ddavid07/UniMovil/blob/main/CONTRIBUTING.md) para las convenciones de ramas, commits, pull requests y comprobaciones.
+Mantén la documentación versionada en `docs/` junto al código. Registra decisiones arquitectónicas relevantes en [docs/adr](https://github.com/ddavid07/UniMovil/tree/main/docs/adr). Sigue la [guía para contribuir](https://github.com/ddavid07/UniMovil/blob/main/CONTRIBUTING.md) para las convenciones de ramas, commits, pull requests y comprobaciones (`format:check`, `lint`, `typecheck`, `test:ci`, `api:test`, `admin:test`, `admin:build`, `test:local-supabase` y `test:web`).
