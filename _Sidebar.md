@@ -22,6 +22,7 @@
 - [Sprint 6 · Cuentas y favoritos](Sprint-6)
 - [Sprint 7 · Incidencias](Sprint-7)
 - [Sprint 8 · Gestión y auditoría](Sprint-8)
+- [Sprint 9 · Avisos y restricciones](Sprint-9)
 
 ### Calidad, guías y memoria
 

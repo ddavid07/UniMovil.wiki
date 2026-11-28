@@ -4,16 +4,16 @@ El proyecto separa las capas de verificación sin agregar resultados de corredor
 
 ## Capas automatizadas vigentes
 
-| Capa | Comando | Qué verifica |
-| --- | --- | --- |
-| **Estilo y linting** | `npm run format:check`, `npm run lint` | Prettier sobre código y documentación y reglas ESLint en todo el monorepo. |
-| **Tipado estricto** | `npm run typecheck` | Compilación `tsc --noEmit` en `@unimovil/admin`, `@unimovil/api`, `@unimovil/mobile` y `@unimovil/contracts`. |
-| **Móvil y dominio (Jest)** | `npm run test:ci` | 19 suites / 64 pruebas en `main` (ampliadas con `IncidentsScreen.test.tsx` en Sprint 8 T6): catálogo, búsqueda, filtros, ubicación, rutas, GTFS, mapa, movilidad e incidencias. |
-| **API (`tsx --test`)** | `npm run api:test` | 9 suites / 24 pruebas (`AuthGuard`, `RolesGuard`, contratos Zod, máquina de estados `HU-055`, sanitización de auditoría, `IncidentManagementService` y evidencias/EXIF). |
-| **Panel Admin** | `npm run admin:test`, `npm run admin:build` | Pruebas de lógica administrativa (`apps/admin/test/incident-admin.spec.ts`, 5 pruebas) y build de producción Vite. |
-| **Integración Supabase** | `npm run test:local-supabase` | Pruebas extremo a extremo contra API + Postgres/PostGIS + Auth + Storage local con cuentas sintéticas y roles de gestión. |
-| **Compatibilidad y bundles Expo** | `npm run check:expo`, `export:android`, `export:ios`, `export:web` | Consistencia de SDK 58 y exportación JavaScript de plataformas. |
-| **Smoke Web Chromium** | `npm run test:web` | Recorrido automatizado sobre `apps/mobile/dist/` en `1280 × 800` y `390 × 844` (búsqueda, ruta a pie y línea 44). |
+| Capa                              | Comando                                                            | Qué verifica                                                                                                                                                                                                 |
+| --------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Estilo y linting**              | `npm run format:check`, `npm run lint`                             | Prettier sobre código y documentación y reglas ESLint en todo el monorepo.                                                                                                                                   |
+| **Tipado estricto**               | `npm run typecheck`                                                | Compilación `tsc --noEmit` en `@unimovil/admin`, `@unimovil/api`, `@unimovil/mobile` y `@unimovil/contracts`.                                                                                                |
+| **Móvil y dominio (Jest)**        | `npm run test:ci`                                                  | 20 suites / 69 pruebas: catálogo, búsqueda, filtros, ubicación, rutas, GTFS, mapa, movilidad e historial/confirmaciones de incidencias.                                                                      |
+| **API (`tsx --test`)**            | `npm run api:test`                                                 | 11 suites / 34 pruebas (`AuthGuard`, `RolesGuard`, contratos Zod incluidos avisos, máquina de estados `HU-055`, sanitización de auditoría, `IncidentManagementService`, `NoticesService` y evidencias/EXIF). |
+| **Panel Admin**                   | `npm run admin:test`, `npm run admin:build`                        | Pruebas de lógica administrativa (`apps/admin/test/incident-admin.spec.ts` y `notices-admin.spec.ts`, 9 pruebas en 4 suites) y build de producción Vite.                                                     |
+| **Integración Supabase**          | `npm run test:local-supabase`                                      | Pruebas extremo a extremo contra API + Postgres/PostGIS + Auth + Storage local con cuentas sintéticas y roles de gestión.                                                                                    |
+| **Compatibilidad y bundles Expo** | `npm run check:expo`, `export:android`, `export:ios`, `export:web` | Consistencia de SDK 58 y exportación JavaScript de plataformas.                                                                                                                                              |
+| **Smoke Web Chromium**            | `npm run test:web`                                                 | Recorrido automatizado sobre `apps/mobile/dist/` en `1280 × 800` y `390 × 844` (búsqueda, ruta a pie y línea 44).                                                                                            |
 
 ## Límites conocidos
 

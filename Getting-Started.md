@@ -12,8 +12,8 @@ Los requisitos y comandos de desarrollo deben seguir la guía del repositorio (N
 ## Aplicaciones del monorepo
 
 - `apps/mobile`: cliente público Android, iOS y exportación web.
-- `apps/api`: API REST NestJS con OpenAPI, Auth/BFF, gestión de incidencias y auditoría.
-- `apps/admin`: panel administrativo React/Vite separado para cola de incidencias y consulta de auditoría (`npm run admin:dev`).
+- `apps/api`: API REST NestJS con OpenAPI, Auth/BFF, gestión de incidencias, avisos oficiales y auditoría.
+- `apps/admin`: panel administrativo React/Vite separado para cola de incidencias, gestión de avisos y consulta de auditoría (`npm run admin:dev`).
 - `packages/contracts`: esquemas Zod y reglas compartidas.
 
 ## Antes de contribuir

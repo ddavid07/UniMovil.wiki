@@ -1,6 +1,6 @@
 # Sprint 8 · Gestión de incidencias y auditoría
 
-- **Estado:** En curso (`#65`, `#66` integradas en `main`; rama `feat/HU-055-056-mobile-incident-status` para `T6`).
+- **Estado:** Incremento integrado en `main` (PRs `#65`, `#66`, `#70`, `#71`, `#72`, `#73`, `#74`) con verificación automatizada en verde; pendientes validación manual Android y aceptación formal PO.
 - **Documento detallado:** [`docs/iterations/sprint-08/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-08/README.md).
 
 ## Objetivo y alcance
@@ -15,6 +15,6 @@ Completar el ciclo de moderación y trazabilidad de incidencias: roles verificad
 
 ## Avance y estado de verificación
 
-- **API, BD y `apps/admin` (`PR #66`):** `RolesGuard`, migración `0004`, `IncidentManagementService`, `IncidentAuditService`, panel `apps/admin`, 24 pruebas API (`npm run api:test`) y 5 pruebas admin (`npm run admin:test`) integrados en `main`.
-- **Cliente móvil y web (`T6`, `feat/HU-055-056-mobile-incident-status`):** detalle propio con historial/respuesta al informante sin notas internas y confirmaciones públicas/propias con 5 pruebas nuevas en `IncidentsScreen.test.tsx` (en fase de integración).
-- **Pendiente de cierre (`T8`/`T9`):** ejecución integrada en CI (`test:local-supabase`, `test:web`), validación manual en Android y confirmación de cierre con Product Owner.
+- **API, BD y `apps/admin` (`PR #66`):** `RolesGuard`, migración `0004`, `IncidentManagementService`, `IncidentAuditService`, panel `apps/admin`, pruebas API y pruebas admin integradas en `main`.
+- **Cliente móvil y web (`T6`, `#70`–`#73`):** detalle propio con historial/respuesta al informante sin notas internas y confirmaciones públicas/propias (`test:ci` `69/69`, `test:web` y `test:local-supabase` en verde en CI).
+- **Pendiente para cierre formal:** validación manual en Android API 36, aceptación formal del Product Owner y política institucional para datos reales.
