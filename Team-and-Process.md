@@ -2,13 +2,13 @@
 
 ## Participantes
 
-| Persona | GitHub | Responsabilidad en Scrum |
-| --- | --- | --- |
-| Daniel David | [@ddavid07](https://github.com/ddavid07) | Product Owner y Developer |
-| Naoufal Kebli | [@Naoufal33](https://github.com/Naoufal33) | Scrum Master y Developer |
-| Pablo Palacios | [@pablopr06](https://github.com/pablopr06) | Developer |
-| Pedro Cespón | [@pcespon](https://github.com/pcespon) | Developer |
-| Charlie Fox | [@CharlieFox06](https://github.com/CharlieFox06) | Developer |
+| Persona        | GitHub                                           | Responsabilidad en Scrum  |
+| -------------- | ------------------------------------------------ | ------------------------- |
+| Daniel David   | [@ddavid07](https://github.com/ddavid07)         | Product Owner y Developer |
+| Naoufal Kebli  | [@Naoufal33](https://github.com/Naoufal33)       | Scrum Master y Developer  |
+| Pablo Palacios | [@pablopr06](https://github.com/pablopr06)       | Developer                 |
+| Pedro Cespón   | [@pcespon](https://github.com/pcespon)           | Developer                 |
+| Charlie Fox    | [@CharlieFox06](https://github.com/CharlieFox06) | Developer                 |
 
 La metodología versionada en el repositorio describe las responsabilidades y el proceso del equipo con más detalle.
 

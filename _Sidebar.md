@@ -23,6 +23,7 @@
 - [Sprint 7 · Incidencias](Sprint-7)
 - [Sprint 8 · Gestión y auditoría](Sprint-8)
 - [Sprint 9 · Avisos y restricciones](Sprint-9)
+- [Sprint 10 · Catálogo y permisos](Sprint-10)
 
 ### Calidad, guías y memoria
 
