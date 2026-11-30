@@ -1,6 +1,6 @@
 # Sprint 8 · Gestión de incidencias y auditoría
 
-- **Estado:** Incremento integrado en `main` (PRs `#65`, `#66`, `#70`, `#71`, `#72`, `#73`, `#74`) con verificación automatizada en verde; pendientes validación manual Android y aceptación formal PO.
+- **Estado:** Cerrado y aceptado por el Product Owner el 30 de noviembre de 2026 (`PR #65`, `#66`, `#70`, `#71`, `#72`, `#73`, `#74`).
 - **Documento detallado:** [`docs/iterations/sprint-08/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-08/README.md).
 
 ## Objetivo y alcance
@@ -16,5 +16,5 @@ Completar el ciclo de moderación y trazabilidad de incidencias: roles verificad
 ## Avance y estado de verificación
 
 - **API, BD y `apps/admin` (`PR #66`):** `RolesGuard`, migración `0004`, `IncidentManagementService`, `IncidentAuditService`, panel `apps/admin`, pruebas API y pruebas admin integradas en `main`.
-- **Cliente móvil y web (`T6`, `#70`–`#73`):** detalle propio con historial/respuesta al informante sin notas internas y confirmaciones públicas/propias (`test:ci` `69/69`, `test:web` y `test:local-supabase` en verde en CI).
-- **Pendiente para cierre formal:** validación manual en Android API 36, aceptación formal del Product Owner y política institucional para datos reales.
+- **Cliente móvil y web (`T6`, `#70`–`#74`):** detalle propio con historial/respuesta al informante sin notas internas y confirmaciones públicas/propias (`api:test` `34/34`, `admin:test` `9/9`, `test:ci` `69/69`, `test:web`, `export:android` y `test:local-supabase` en verde).
+- **Límites vigentes del cierre:** validación nativa iOS como excepción documentada por falta de macOS/Xcode (`export:ios` comprueba el bundle JS) y datos/cuentas sintéticas locales hasta contar con entorno gestionado y política institucional.

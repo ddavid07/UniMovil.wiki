@@ -13,7 +13,7 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 | **5**  | Accesibilidad, certeza de fuentes y recursos de movilidad (`HU-024`, `HU-040`–`HU-045`)                       | Cerrado (`PR #50`, `HU-024` abierta)                  | [Sprint 5](Sprint-5)   |
 | **6**  | Cuentas Supabase Auth, perfil, favoritos y BFF web (`HU-001`–`006`, `HU-014`, `HU-060`, `HU-090`–`093`)       | Cerrado (`PR #50`)                                    | [Sprint 6](Sprint-6)   |
 | **7**  | Envío privado de incidencias, evidencias EXIF-clean e historial (`HU-050`–`HU-053`)                           | Cerrado (`PR #50`)                                    | [Sprint 7](Sprint-7)   |
-| **8**  | Gestión de incidencias, panel `apps/admin` y auditoría (`HU-054`–`056`, `HU-077`, `HU-097`)                   | Integrado en `main` (`PR #65`–`#74`; pend. nativa/PO) | [Sprint 8](Sprint-8)   |
+| **8**  | Gestión de incidencias, panel `apps/admin` y auditoría (`HU-054`–`056`, `HU-077`, `HU-097`)                   | Cerrado (`30/11/2026`, `PR #65`–`#74`)              | [Sprint 8](Sprint-8)   |
 | **9**  | Avisos y restricciones del campus (`HU-016`, `HU-057`–`059`)                                                  | Cerrado en `main` (`PR #75`, `#77`, `#78`) + RTF      | [Sprint 9](Sprint-9)   |
 | **10** | Administración de edificios, categorías, accesibilidad, salud y roles (`HU-070`, `071`, `073`, `075`, `076`)  | Corte API + `apps/admin` en rama (pend. `T5` y CI)    | [Sprint 10](Sprint-10) |
 

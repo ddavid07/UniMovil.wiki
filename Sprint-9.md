@@ -17,4 +17,4 @@ Permitir que gestores y administradores autorizados redacten borradores, previsu
 
 - **Contratos, BD, API y `apps/admin` (`PR #75` + RTF):** `packages/contracts/src/notices.ts`, migración `0005`, `NoticesController`/`AdminNoticesController`, vista `NoticesManagementView` y auditoría en `unimovil.incident_audit_events`.
 - **Cliente público y rutas (`PR #78`, `PR #77` + RTF):** pantalla `/notices`, enlace en `CampusScreen`, banner en `RoutePlanner` y correcciones de filtrado/medianoche GTFS.
-- **Pruebas:** `npm run test:ci` (`22 suites / 87 pruebas`), `npm run api:test` (`12 suites / 35 pruebas`), `npm run admin:test` (`4 suites / 11 pruebas`), `npm run admin:build`, `npm run lint`, `npm run typecheck`, `npm run test:web` y `npm run test:local-supabase` (pendiente validación nativa iOS por ausencia de macOS/Xcode).
+- **Pruebas de cierre del Sprint:** `npm run test:ci` (`23 suites / 92 pruebas`), `npm run api:test` (`12 suites / 36 pruebas`), `npm run admin:test` (`4 suites / 11 pruebas`), `npm run admin:build`, `npm run lint`, `npm run typecheck`, `npm run test:web` y `npm run test:local-supabase` (pendiente validación nativa iOS por ausencia de macOS/Xcode).
