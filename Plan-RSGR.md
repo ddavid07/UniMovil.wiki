@@ -4,21 +4,21 @@ El registro completo, las escalas de probabilidad/consecuencia, la matriz SQAS-S
 
 ## Resumen priorizado vigente (`RG-01`–`RG-13`)
 
-| ID        | Riesgo                                                                 | Tipo                     | Nivel  | Exp. | Tratamiento principal                                                                 |
-| --------- | ---------------------------------------------------------------------- | ------------------------ | :----: | :--: | ------------------------------------------------------------------------------------- |
-| **RG-02** | Incertidumbre de accesibilidad en rutas y recursos (`HU-024`)          | Técnico / datos          | **IN** |  16  | Conservar desconocido lo no verificado; no etiquetar como accesible sin confirmación. |
-| **RG-06** | Operación con datos reales sin titularidad, SMTP o moderación          | Operación / privacidad   | **IN** |  16  | Limitar Sprints actuales a Supabase local y cuentas/incidencias sintéticas.           |
-| **RG-10** | Dependencia de código o textos con IA sin revisión ni dominio          | Proceso / equipo         | **IN** |  16  | PRs acotadas, revisión del diff, pruebas entendidas y validación en RTF.              |
-| **RG-05** | Ausencia de validación nativa iOS por falta de macOS/Xcode             | Técnico / verificación   | **H**  |  15  | Registrar explícitamente la excepción y distinguir export JS de build nativo.         |
-| **RG-01** | Cobertura, grafo peatonal o catálogo OSM incompletos o desactualizados | Técnico / datos          | **H**  |  12  | Preservar procedencia, licencia y fecha; no inferir apertura ni accesos.              |
-| **RG-11** | Pérdida de ritmo semanal y acumulación de trabajo en Sprints 8–13      | Proyecto / planificación | **H**  |  12  | Dividir Sprints en cortes verticales semanales y ajustar alcance con el PO.           |
-| **RG-03** | Disponibilidad y condiciones del proveedor de teselas OSM              | Técnico / proveedor      | **M**  |  9   | Bajo volumen interactivo, atribución visible y sin precarga ni uso offline.           |
-| **RG-04** | Vigencia de horarios estáticos de EMT (sin tiempo real)                | Técnico / datos          | **M**  |  9   | Mostrar fecha del snapshot GTFS y enlace oficial de avisos EMT.                       |
-| **RG-07** | Alertas y avisos en dependencias del monorepo                          | Técnico / mantenimiento  | **M**  |  9   | Lockfile reproducible, `npx expo install` y auditoría antes de cambios mayores.       |
-| **RG-12** | Desfase entre código, contratos, documentación y Wiki                  | Proceso / configuración  | **M**  |  9   | Mantener `docs/` como fuente única y actualizar trazabilidad en cada PR.              |
-| **RG-13** | Integración de monorepo y CI al ampliar `apps/admin` y workspaces      | Técnico / integración    | **M**  |  9   | Reutilizar `@unimovil/contracts` y pasar la batería completa en local y CI.           |
-| **RG-09** | Exposición de secretos o datos personales en repo o registros          | Seguridad / privacidad   | **M**  |  8   | Secret scanning, push protection, `.env.local` ignorado y redacción en auditoría.     |
-| **RG-08** | Diferencia entre workflows locales y Settings efectivos de GitHub      | Proyecto / config.       | **L**  |  6   | Contrastar periodicidad de protección de `main` y checks requeridos con ADR-0006.     |
+| ID        | Riesgo                                                                                      | Tipo                     | Nivel  | Exp. | Tratamiento principal                                                                                 |
+| --------- | ------------------------------------------------------------------------------------------- | ------------------------ | :----: | :--: | ----------------------------------------------------------------------------------------------------- |
+| **RG-02** | Incertidumbre de accesibilidad en rutas y recursos (`HU-024`)                               | Técnico / datos          | **IN** |  16  | Conservar desconocido lo no verificado; no etiquetar como accesible sin confirmación.                 |
+| **RG-06** | Operación con datos reales sin titularidad, SMTP o moderación                               | Operación / privacidad   | **IN** |  16  | Limitar Sprints actuales a Supabase local y cuentas/incidencias sintéticas.                           |
+| **RG-10** | Dependencia de código o textos con IA sin revisión ni dominio                               | Proceso / equipo         | **IN** |  16  | PRs acotadas, revisión del diff, pruebas entendidas y validación en RTF.                              |
+| **RG-05** | Ausencia de validación nativa iOS por falta de macOS/Xcode                                  | Técnico / verificación   | **H**  |  15  | Registrar explícitamente la excepción y distinguir export JS de build nativo.                         |
+| **RG-01** | Cobertura, grafo peatonal o catálogo OSM incompletos o desactualizados                      | Técnico / datos          | **H**  |  12  | Preservar procedencia, licencia y fecha; no inferir apertura ni accesos.                              |
+| **RG-11** | Pérdida de ritmo semanal en Sprint 10 en curso y Sprints 11–13 propuestos (tras cerrar 1–9) | Proyecto / planificación | **H**  |  12  | Dividir en cortes semanales, ajustar con el PO y vigilar PRs abiertas (> 5 días) (`rev. 30/11/2026`). |
+| **RG-03** | Disponibilidad y condiciones del proveedor de teselas OSM                                   | Técnico / proveedor      | **M**  |  9   | Bajo volumen interactivo, atribución visible y sin precarga ni uso offline.                           |
+| **RG-04** | Vigencia de horarios estáticos de EMT (sin tiempo real)                                     | Técnico / datos          | **M**  |  9   | Mostrar fecha del snapshot GTFS y enlace oficial de avisos EMT.                                       |
+| **RG-07** | Alertas y avisos en dependencias del monorepo                                               | Técnico / mantenimiento  | **M**  |  9   | Lockfile reproducible, `npx expo install` y auditoría antes de cambios mayores.                       |
+| **RG-12** | Desfase entre código, contratos, documentación y Wiki                                       | Proceso / configuración  | **M**  |  9   | Mantener `docs/` como fuente única y actualizar trazabilidad en cada PR.                              |
+| **RG-13** | Rotura regresiva de contratos, tipado o CI en `apps/admin` (integrada desde Sprint 8)       | Técnico / integración    | **M**  |  9   | Reutilizar `@unimovil/contracts` y vigilar fallos en `typecheck`/`admin:build` (`rev. 30/11/2026`).   |
+| **RG-09** | Exposición de secretos o datos personales en repo o registros                               | Seguridad / privacidad   | **M**  |  8   | Secret scanning, push protection, `.env.local` ignorado y redacción en auditoría.                     |
+| **RG-08** | Diferencia entre workflows locales y Settings efectivos de GitHub                           | Proyecto / config.       | **L**  |  6   | Contrastar periodicidad de protección de `main` y checks requeridos con ADR-0006.                     |
 
 ## Criterio de seguimiento
 
