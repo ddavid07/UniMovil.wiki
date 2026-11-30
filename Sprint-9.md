@@ -1,19 +1,20 @@
 # Sprint 9 · Avisos y restricciones del campus
 
-- **Estado:** En curso (corte parcial de ciclo de vida, permisos, vista administrativa y trazabilidad implementado en rama local; pendiente integración con clientes públicos web/móvil y CI Supabase).
+- **Estado:** Cerrado en `main` (PRs `#75`, `#77`, `#78`) y endurecido tras la [RTF con el Grupo 6](https://github.com/ddavid07/UniMovil/blob/main/docs/meetings/2026-11-30-rtf-unimovil-grupo-6.md).
 - **Documento detallado:** [`docs/iterations/sprint-09/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-09/README.md).
 
 ## Objetivo y alcance
 
-Permitir que gestores y administradores autorizados redacten borradores, previsualicen, programen fechas de vigencia, publiquen, editen y retiren avisos y restricciones oficiales del campus con trazabilidad e historial administrativo, exponiendo al público únicamente los avisos publicados dentro de su ventana de vigencia (`ADR-0019`).
+Permitir que gestores y administradores autorizados redacten borradores, previsualicen, programen fechas de vigencia, publiquen, editen y retiren avisos y restricciones oficiales del campus con trazabilidad e historial administrativo (`apps/admin` + `apps/api`), mientras el público consulta los avisos vigentes en `/notices` y recibe alertas accesibles sobre rutas afectadas (`RoutePlanner`, `ADR-0019`).
 
 ## Historias tratadas
 
-- **HU-016**: zonas restringidas, vigencia temporal y límites de impacto en rutas (`affectsRouting` solo con restricción confirmada, ubicación acotada y nota explícita).
-- **HU-057** y **HU-059**: creación de borradores privados, programación por fecha/hora, edición con bloqueo optimista (`expectedRevision`) y retirada con motivo conservando historial.
-- **HU-058**: consulta pública filtrada (`GET /notices` y `GET /notices/:publicId`) ordenada por prioridad y última actualización.
+- **HU-016**: zonas restringidas, vigencia temporal, alerta en `RoutePlanner` y límites de impacto en rutas (`affectsRouting` solo con restricción confirmada, ubicación acotada y nota explícita).
+- **HU-057** y **HU-059**: creación de borradores privados, programación por fecha/hora, edición con bloqueo optimista (`expectedRevision`), selección asíncrona segura, preservación de segundos y retirada con motivo conservando historial.
+- **HU-058**: consulta pública filtrada (`GET /notices`, `GET /notices/:publicId` y pantalla `/notices` ordenada por prioridad y última actualización).
 
-## Avance y estado de verificación
+## Verificación integrada
 
-- **Contratos, BD, API y `apps/admin` (corte servidor/gestión):** `packages/contracts/src/notices.ts`, migración `0005` (`unimovil.notices`, vista `public_notices` y extensión de auditoría), `NoticesController`/`AdminNoticesController`, vista `NoticesManagementView` en `apps/admin` y pruebas unitarias (`npm run api:test` `34/34`, `npm run admin:test` `9/9`, `npm run admin:build`, `lint` y `typecheck` en verde).
-- **Pendiente para cerrar el Sprint:** integrar la vista pública y capa de mapa/rutas en `apps/mobile` y cliente web (`T6`–`T7`), ejecutar `test:local-supabase` en CI/Docker, validar cliente web (`test:web`) / Android y obtener aceptación del Product Owner.
+- **Contratos, BD, API y `apps/admin` (`PR #75` + RTF):** `packages/contracts/src/notices.ts`, migración `0005`, `NoticesController`/`AdminNoticesController`, vista `NoticesManagementView` y auditoría en `unimovil.incident_audit_events`.
+- **Cliente público y rutas (`PR #78`, `PR #77` + RTF):** pantalla `/notices`, enlace en `CampusScreen`, banner en `RoutePlanner` y correcciones de filtrado/medianoche GTFS.
+- **Pruebas:** `npm run test:ci` (`22 suites / 87 pruebas`), `npm run api:test` (`12 suites / 35 pruebas`), `npm run admin:test` (`4 suites / 11 pruebas`), `npm run admin:build`, `npm run lint`, `npm run typecheck`, `npm run test:web` y `npm run test:local-supabase` (pendiente validación nativa iOS por ausencia de macOS/Xcode).
