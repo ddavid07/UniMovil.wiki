@@ -15,10 +15,10 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 | **7**  | Envío privado de incidencias, evidencias EXIF-clean e historial (`HU-050`–`HU-053`)                           | Cerrado (`PR #50`)                                 | [Sprint 7](Sprint-7)   |
 | **8**  | Gestión de incidencias, panel `apps/admin` y auditoría (`HU-054`–`056`, `HU-077`, `HU-097`)                   | Cerrado (`30/11/2026`, `PR #65`–`#74`)             | [Sprint 8](Sprint-8)   |
 | **9**  | Avisos y restricciones del campus (`HU-016`, `HU-057`–`059`)                                                  | Cerrado en `main` (`PR #75`, `#77`, `#78`)         | [Sprint 9](Sprint-9)   |
-| **10** | Administración de edificios, categorías, accesibilidad, salud y roles (`HU-070`, `071`, `073`, `075`, `076`)  | Corte API + `apps/admin` en rama (pend. `T5` y CI) | [Sprint 10](Sprint-10) |
+| **10** | Administración de edificios, categorías, accesibilidad, salud y roles (`HU-070`, `071`, `073`, `075`, `076`)  | Cerrado (`02/12/2026`, exc. Android)               | [Sprint 10](Sprint-10) |
+| **11** | Transporte manual, importador GTFS EMT y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`)            | En curso (corte API/BD `T2`–`T5`, pend. admin/web) | [Sprint 11](Sprint-11) |
 
-## Planes propuestos (Sprints 11–13)
+## Planes propuestos (Sprints 12–13)
 
-- [Sprint 11](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-11/README.md): transporte, importadores validados y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`).
 - [Sprint 12](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-12/README.md): preferencias, rutas habituales, enlaces compartidos y notificaciones (`HU-007`, `HU-017`, `HU-029`, `HU-061`–`HU-066`).
 - [Sprint 13](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-13/README.md): resiliencia, accesibilidad transversal, ayuda y preparación de versión (`HU-094`–`HU-096`, `HU-098`).

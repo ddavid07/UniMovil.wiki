@@ -24,6 +24,7 @@
 - [Sprint 8 · Gestión y auditoría](Sprint-8)
 - [Sprint 9 · Avisos y restricciones](Sprint-9)
 - [Sprint 10 · Catálogo y permisos](Sprint-10)
+- [Sprint 11 · Transporte y GTFS](Sprint-11)
 
 ### Calidad, guías y memoria
 

@@ -10,13 +10,14 @@ La matriz completa de las **69 historias de usuario (`HU-001`–`HU-099`)** y su
 | **Corte implementado, abiertas**                  |     3     | `HU-024` (sin ruta accesible), `HU-092` (sin preferencias persistentes) y `HU-097` (auditoría de incidencias, avisos y corte inicial de catálogo/roles). |
 | **Cerrados en `main` en Sprint 8**                |     4     | `HU-054`, `HU-055`, `HU-056` y `HU-077` (`PR #65`–`#74`, aceptados por PO el `30/11/2026`).                                                              |
 | **Cerrados en `main` en Sprint 9**                |     4     | `HU-016`, `HU-057`, `HU-058`, `HU-059` (integrados en `#75`, `#77`, `#78`).                                                                              |
-| **Corte API/Admin Sprint 10 (en curso)**          |     5     | `HU-070`, `HU-071`, `HU-073`, `HU-075`, `HU-076` (contratos, migración `0006`, API y `apps/admin`; pendiente `T5` móvil/web y CI).                       |
-| **Propuestas Sprints 11–13 y fuera de horizonte** |    19     | Transporte e importadores, personalización y calidad transversal (`HU-028`, `HU-078`, `HU-079` fuera del horizonte actual).                              |
+| **Cerrados en `main` en Sprint 10**               |     5     | `HU-070`, `HU-071`, `HU-073`, `HU-075`, `HU-076` (CI, Supabase local y smoke web en verde; excepción Android documentada).                               |
+| **En curso en Sprint 11 (corte API/BD)**          |     3     | `HU-072`, `HU-074`, `HU-080` (+ extensión GTFS de `HU-075`; `ADR-0021`, migración `0007`, contratos y API; pend. `apps/admin`, clientes públicos y CI).  |
+| **Propuestas Sprints 12–13 y fuera de horizonte** |    16     | Personalización y calidad transversal (`HU-028`, `HU-078`, `HU-079` fuera del horizonte actual).                                                         |
 
 ## Trazabilidad por capas
 
 - **Requisitos:** `docs/requirements/user-stories/*.md` (`HU-XXX` y `HU-XXX.n`).
-- **Decisiones técnicas:** 20 ADRs en [`docs/adr/`](https://github.com/ddavid07/UniMovil/tree/main/docs/adr).
+- **Decisiones técnicas:** 21 ADRs en [`docs/adr/`](https://github.com/ddavid07/UniMovil/tree/main/docs/adr).
 - **Código y contratos:** `packages/contracts/`, `apps/api/`, `apps/admin/` y `apps/mobile/`.
 - **Evidencias de prueba:** `apps/mobile/src/**/*.test.*`, `apps/api/test/*.spec.ts`, `apps/admin/test/*.spec.ts`, `scripts/test-local-supabase.mjs` y `scripts/test-web.mjs`.
 
