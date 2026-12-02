@@ -4,15 +4,15 @@ La matriz completa de las **69 historias de usuario (`HU-001`–`HU-099`)** y su
 
 ## Resumen de cobertura actual
 
-| Situación funcional                               | Historias | Cobertura principal                                                                                                                                      |
-| ------------------------------------------------- | :-------: | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Implementadas Sprints 1–7**                     |    34     | Cubiertas con suites Jest, API, integración Supabase local, Chromium y validación Android API 36.                                                        |
-| **Corte implementado, abiertas**                  |     3     | `HU-024` (sin ruta accesible), `HU-092` (sin preferencias persistentes) y `HU-097` (auditoría de incidencias, avisos y corte inicial de catálogo/roles). |
-| **Cerrados en `main` en Sprint 8**                |     4     | `HU-054`, `HU-055`, `HU-056` y `HU-077` (`PR #65`–`#74`, aceptados por PO el `30/11/2026`).                                                              |
-| **Cerrados en `main` en Sprint 9**                |     4     | `HU-016`, `HU-057`, `HU-058`, `HU-059` (integrados en `#75`, `#77`, `#78`).                                                                              |
-| **Cerrados en `main` en Sprint 10**               |     5     | `HU-070`, `HU-071`, `HU-073`, `HU-075`, `HU-076` (CI, Supabase local y smoke web en verde; excepción Android documentada).                               |
-| **En curso en Sprint 11 (corte API/BD)**          |     3     | `HU-072`, `HU-074`, `HU-080` (+ extensión GTFS de `HU-075`; `ADR-0021`, migración `0007`, contratos y API; pend. `apps/admin`, clientes públicos y CI).  |
-| **Propuestas Sprints 12–13 y fuera de horizonte** |    16     | Personalización y calidad transversal (`HU-028`, `HU-078`, `HU-079` fuera del horizonte actual).                                                         |
+| Situación funcional                                  | Historias | Cobertura principal                                                                                                                                      |
+| ---------------------------------------------------- | :-------: | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Implementadas Sprints 1–7**                        |    34     | Cubiertas con suites Jest, API, integración Supabase local, Chromium y validación Android API 36.                                                        |
+| **Corte implementado, abiertas**                     |     3     | `HU-024` (sin ruta accesible), `HU-092` (sin preferencias persistentes) y `HU-097` (auditoría de incidencias, avisos y corte inicial de catálogo/roles). |
+| **Cerrados en `main` en Sprint 8**                   |     4     | `HU-054`, `HU-055`, `HU-056` y `HU-077` (`PR #65`–`#74`, aceptados por PO el `30/11/2026`).                                                              |
+| **Cerrados en `main` en Sprint 9**                   |     4     | `HU-016`, `HU-057`, `HU-058`, `HU-059` (integrados en `#75`, `#77`, `#78`).                                                                              |
+| **Cerrados en `main` en Sprint 10**                  |     5     | `HU-070`, `HU-071`, `HU-073`, `HU-075`, `HU-076` (CI, Supabase local y smoke web en verde; excepción Android documentada).                               |
+| **En curso en Sprint 11 (API/BD + Admin `T2`–`T6`)** |     3     | `HU-072`, `HU-074`, `HU-080` (+ extensión GTFS de `HU-075`; `ADR-0021`, migración `0007`, API y `apps/admin`; pend. clientes públicos y CI).             |
+| **Propuestas Sprints 12–13 y fuera de horizonte**    |    16     | Personalización y calidad transversal (`HU-028`, `HU-078`, `HU-079` fuera del horizonte actual).                                                         |
 
 ## Trazabilidad por capas
 
