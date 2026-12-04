@@ -1,6 +1,6 @@
 # Sprint 11 · Transporte, importación GTFS y salud de fuentes
 
-- **Estado:** En desarrollo (`HU-072`, `HU-074`, `HU-075`, `HU-080`, refinadas por el PO el 02/12/2026). Completados los cortes técnicos API/BD (`T2`–`T5` en `feat/sprint-11-gtfs-staging-api`, [ADR-0021](https://github.com/ddavid07/UniMovil/blob/main/docs/adr/0021-transit-management-and-gtfs-import.md)) y panel `apps/admin` (`T6` en `feat/sprint-11-admin-transit-import`); pendientes clientes público móvil/web (`T7`), `test:local-supabase`, nativa y cierre PO.
+- **Estado:** Cortes técnicos integrados en `main` (`#97` [ADR-0021](https://github.com/ddavid07/UniMovil/blob/main/docs/adr/0021-transit-management-and-gtfs-import.md) + API GTFS/transporte, `#98` módulo administrativo en `apps/admin`, `#99` consumo público móvil/web `T7` y `#100` pruebas QA/RBAC/e2e `T8`); pendientes `test:local-supabase` en CI Docker, validación nativa y cierre formal PO (`T9`).
 - **Documento detallado:** [`docs/iterations/sprint-11/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-11/README.md).
 
 ## Alcance cubierto

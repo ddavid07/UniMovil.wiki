@@ -25,6 +25,7 @@
 - [Sprint 9 · Avisos y restricciones](Sprint-9)
 - [Sprint 10 · Catálogo y permisos](Sprint-10)
 - [Sprint 11 · Transporte y GTFS](Sprint-11)
+- [Sprint 12 · Preferencias y enlaces](Sprint-12)
 
 ### Calidad, guías y memoria
 
