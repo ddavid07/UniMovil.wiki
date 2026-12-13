@@ -19,6 +19,7 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 | **11** | Transporte manual, importador GTFS EMT y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`)            | Integrado en `main` (`#97`–`#100`, pend. cierre PO `T9`)   | [Sprint 11](Sprint-11) |
 | **12** | Preferencias, rutas guardadas, enlaces compartidos e idioma (`HU-007`, `HU-017`, `HU-029`, `HU-061`–`066`)    | En curso (cortes 1–2 `ADR-0022`, pend. push `T4` y cierre) | [Sprint 12](Sprint-12) |
 
-## Planes propuestos (Sprint 13)
+## Planes propuestos (Sprints 13–14)
 
 - [Sprint 13](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-13/README.md): resiliencia, accesibilidad transversal, ayuda y preparación de versión (`HU-094`–`HU-096`, `HU-098`).
+- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; plan futuro pendiente de cierre del Sprint 13 y aprobación del PO).
