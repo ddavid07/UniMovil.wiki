@@ -16,7 +16,7 @@ Unificar el sistema visual de UniMovil hacia una interfaz cartográfica más lim
 
 ## Guía de tokens AA y primitivos
 
-- **Paleta:** granate UCM (`#B71234` / `#8F102C`) para identidad institucional; azul `#1557B0` para acciones cartográficas y foco; bordes de control `#667085` (`4,98:1`); tonos semánticos AA para éxito (`#166534` / `#E8F5EE`), peligro (`#9B1C31` / `#FCE8EC`) y advertencia (`#92400E` / `#FEF3C7`).
+- **Paleta:** granate UCM (`#B71234` / `#8F102C`) para identidad institucional; azul `#1557B0` para acciones cartográficas y foco; bordes de control `#667085` (`4,97:1`); tonos semánticos AA para éxito (`#166534` / `#E8F5EE`), peligro (`#9B1C31` / `#FCE8EC`) y advertencia (`#92400E` / `#FEF3C7`).
 - **Tipografía y escala:** tipografía del sistema con suelo mínimo `12 px`, evitando alturas fijas que recorten al `200 %`; 3 niveles de elevación (`flat`, `raised`, `floating`).
 - **Primitivos ligeros (`apps/mobile/src/shared/ui/`):** `SurfaceCard`, `ActionButton`, `FilterChip`, `CollapsibleSection` y `ScreenShell`, más la renovación visual de `StateBanner` y variables CSS equivalentes en `apps/admin`.
 
