@@ -19,7 +19,7 @@ El proyecto separa las capas de verificación sin agregar resultados de corredor
 
 ## Límites conocidos
 
-- **Validación en runners y dispositivos:** la matriz local y los builds en GitHub Actions se registran por separado. Quedan pendientes los recorridos con TalkBack y VoiceOver.
+- **Validación del [Sprint 13](Sprint-13)**. En la [PR #117](https://github.com/ddavid07/UniMovil/pull/117) pasaron la matriz web, los builds de Android e iOS y el arranque en simulador iOS. Quedan pendientes los recorridos interactivos y las pruebas con TalkBack y VoiceOver.
 - **Entorno local:** Auth, Storage y moderación se prueban con Supabase local e identidades sintéticas.
 
 ## Referencias
