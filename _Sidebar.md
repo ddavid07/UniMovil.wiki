@@ -26,6 +26,7 @@
 - [Sprint 10 · Catálogo y permisos](Sprint-10)
 - [Sprint 11 · Transporte y GTFS](Sprint-11)
 - [Sprint 12 · Preferencias y enlaces](Sprint-12)
+- [Sprint 13 · Resiliencia y builds](Sprint-13)
 - [Sprint 14 · Pulido visual (propuesto)](Sprint-14)
 
 ### Calidad, guías y memoria

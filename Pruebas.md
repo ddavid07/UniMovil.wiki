@@ -12,17 +12,19 @@ El proyecto separa las capas de verificación sin agregar resultados de corredor
 | **API (`tsx --test`)**            | `npm run api:test`                                                 | 19 suites / 70 pruebas (`AuthGuard`, `RolesGuard`, `AccountController` baja segura, `PersonalizationService`/`Controller` `Sprint 12`, contratos Zod, máquina de estados `HU-055`, auditoría, `NoticesService`, evidencias/EXIF, catálogo/roles `Sprint 10` y transporte/GTFS `Sprint 11`). |
 | **Panel Admin**                   | `npm run admin:test`, `npm run admin:build`                        | Pruebas de lógica administrativa (`incident-admin.spec.ts`, `notices-admin.spec.ts`, `catalog-admin.spec.ts` y `transit-admin.spec.ts`, 22 pruebas en 7 suites) y build de producción Vite.                                                                                                 |
 | **Integración Supabase**          | `npm run test:local-supabase`                                      | Pruebas extremo a extremo contra API + Postgres/PostGIS + Auth + Storage local con cuentas sintéticas y roles de gestión.                                                                                                                                                                   |
+| **Scripts y builds**              | `npm run test:scripts`, `npm run build:verify`                     | Pruebas `node --test` de reproducibilidad, gobernanza SHA-pinned en `.github/workflows`, plantilla `.env.example`, permisos nativos y hashes SHA-256 de `dist/`.                                                                                                                            |
 | **Compatibilidad y bundles Expo** | `npm run check:expo`, `export:android`, `export:ios`, `export:web` | Consistencia de SDK 58 y exportación JavaScript de plataformas.                                                                                                                                                                                                                             |
-| **Smoke Web Chromium**            | `npm run test:web`                                                 | Recorrido automatizado sobre `apps/mobile/dist/` en `1280 × 800` y `390 × 844` (búsqueda, ruta a pie, línea 44, `/incidents` y `/notices` con salto al marcador).                                                                                                                           |
+| **Smoke Web y matriz**            | `npm run test:web` · `npm run test:web:matrix`                     | Recorrido automatizado sobre `apps/mobile/dist/` en `1280 × 800`, `390 × 844` y `320 × 640` en Chromium y, mediante el job paralelo `web-browser-matrix` (`ADR-0024`), en Firefox y WebKit.                                                                                                 |
+| **Builds nativos CI**             | `.github/workflows/native-builds.yml`                              | Prebuild limpio + Gradle debug APK (`ubuntu-latest`) y prebuild limpio + CocoaPods + `xcodebuild` para simulador iOS (`macos-latest`) con evidencia sanitizada (`ADR-0024`).                                                                                                                |
 
 ## Límites conocidos
 
-- **iOS nativo:** pendiente de entorno macOS/Xcode (`export:ios` solo valida el bundle JS).
-- **Navegadores:** la comprobación automática web cubre Chromium; no sustituye pruebas manuales completas en Firefox o Safari.
+- **Validación del [Sprint 13](Sprint-13)**. En la [PR #117](https://github.com/ddavid07/UniMovil/pull/117) pasaron la matriz web, los builds de Android e iOS y el arranque en simulador iOS. Quedan pendientes los recorridos interactivos y las pruebas con TalkBack y VoiceOver.
 - **Entorno local:** Auth, Storage y moderación se prueban con Supabase local e identidades sintéticas.
 
 ## Referencias
 
 - [Resumen de pruebas y guía RTF en `main`](https://github.com/ddavid07/UniMovil/blob/main/docs/validation/testing-and-rtf-demo.md)
 - [Matriz de Trazabilidad](Trazabilidad)
-- [Workflow de CI](https://github.com/ddavid07/UniMovil/blob/main/.github/workflows/ci.yml)
+- [Workflow principal de CI](https://github.com/ddavid07/UniMovil/blob/main/.github/workflows/ci.yml)
+- [Seguimiento de builds nativos y matriz web](Sprint-13)
