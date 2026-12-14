@@ -1,6 +1,6 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA (Plan propuesto)
 
-- **Estado:** Plan futuro propuesto — el Sprint 14 y la historia candidata `HU-100` siguen pendientes de cierre del Sprint 13, refinamiento y aprobación del Product Owner. Como avance técnico en rama se ha implementado el corte **PR 14.1** (`feat/sprint-14-design-tokens`, commit `6b60a5a`) con comprobaciones estáticas y pruebas unitarias Jest en local; quedan pendientes `PR 14.2`–`14.4`, `export:web`, `test:web`, administración, validación manual de accesibilidad y el cierre con el Product Owner.
+- **Estado:** Plan futuro propuesto — el Sprint 14 y la historia candidata `HU-100` siguen pendientes de cierre del Sprint 13, refinamiento y aprobación del Product Owner. Como avance técnico en rama se ha implementado el corte **PR 14.1** (`feat/sprint-14-design-tokens`, commit `6b60a5a`) con comprobaciones estáticas, pruebas unitarias Jest y exportación web (`export:web`) en local; quedan pendientes `PR 14.2`–`14.4`, `test:web`, administración, validación manual de accesibilidad y el cierre con el Product Owner.
 - **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
@@ -34,7 +34,8 @@ Unificar el sistema visual de UniMovil hacia una interfaz cartográfica más lim
   - `npm run lint` (sin errores).
   - `npm run typecheck` (correcto en los 4 workspaces: `@unimovil/admin`, `@unimovil/api`, `@unimovil/mobile`, `@unimovil/contracts`).
   - `npm run test:ci`: `38` suites / `196` pruebas pasando (incluyendo contraste AA, tipografía, primitivos UI y banners semánticos).
-- **Pendiente:** `npm run admin:test`, `npm run admin:build`, `npm run export:web`, `npm run test:web` (`320 px` y `200 %`), recorrido manual de teclado y TalkBack/VoiceOver, cortes `PR 14.2`–`14.4` y aceptación del Product Owner.
+  - `npm run export:web` (exportación web completada sin errores; `8` rutas estáticas).
+- **Pendiente:** `npm run admin:test`, `npm run admin:build`, `npm run test:web` (`320 px` y `200 %`), recorrido manual de teclado y TalkBack/VoiceOver, cortes `PR 14.2`–`14.4` y aceptación del Product Owner.
 
 ## Restricciones y exclusiones
 
