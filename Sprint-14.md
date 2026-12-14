@@ -1,6 +1,6 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA (Plan propuesto)
 
-- **Estado:** Plan futuro propuesto — pendiente de cierre del Sprint 13, refinamiento y aprobación del Product Owner. Sin implementación iniciada ni comprobaciones ejecutadas.
+- **Estado:** Plan futuro propuesto — el Sprint 14 y la historia candidata `HU-100` siguen pendientes de cierre del Sprint 13, refinamiento y aprobación del Product Owner. Como avance técnico en rama se ha implementado el corte **PR 14.1** (`feat/sprint-14-design-tokens`, commit `6b60a5a`) con comprobaciones estáticas y pruebas unitarias Jest en local; quedan pendientes `PR 14.2`–`14.4`, `export:web`, `test:web`, administración, validación manual de accesibilidad y el cierre con el Product Owner.
 - **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
@@ -22,10 +22,19 @@ Unificar el sistema visual de UniMovil hacia una interfaz cartográfica más lim
 
 ## Plan previsto (4 PRs pequeños)
 
-1. **PR 14.1 (`feat/sprint-14-design-tokens`):** tokens AA en `theme.ts`, primitivos base, `:focus-visible` en `web.css` y renovación de `StateBanner`.
-2. **PR 14.2 (`feat/sprint-14-campus-map-refresh`):** overlays y marcadores en `CampusMap.tsx` y `LeafletCampusMap.web.tsx`, cabecera y *Place Preview Card* en `CampusScreen.tsx`, `PlaceSearch.tsx`, `PlaceCategoryFilters.tsx`, `PlaceResults.tsx` y `MapAttribution.tsx`.
-3. **PR 14.3 (`feat/sprint-14-mobile-consistency`):** paneles de herramientas (`RoutePlanner`, `TransitPanel`, `NearbyPlaces`, `MobilityResourcesPanel`) y pantallas secundarias (Avisos, Cuenta/Preferencias, Incidencias).
-4. **PR 14.4 (`feat/sprint-14-admin-refresh`):** variables CSS AA y navegación adaptable en `apps/admin/src/styles.css` y `App.tsx`.
+1. **PR 14.1 (`feat/sprint-14-design-tokens`) — Implementado en rama (`6b60a5a`, 11 archivos):** tokens AA en `apps/mobile/src/shared/theme.ts`, 5 primitivos + barrel + pruebas en `apps/mobile/src/shared/ui/` (`SurfaceCard.tsx`, `ActionButton.tsx`, `FilterChip.tsx`, `CollapsibleSection.tsx`, `ScreenShell.tsx`, `index.ts`, `ui-primitives.test.tsx`), `:focus-visible` y fondo `#f6f8fb` en `apps/mobile/src/styles/web.css`, y renovación visual de `StateBanner` (`apps/mobile/src/shared/errors/index.tsx` y `states.test.tsx`).
+2. **PR 14.2 (`feat/sprint-14-campus-map-refresh`) — Pendiente:** overlays y marcadores en `CampusMap.tsx` y `LeafletCampusMap.web.tsx`, cabecera y *Place Preview Card* en `CampusScreen.tsx`, `PlaceSearch.tsx`, `PlaceCategoryFilters.tsx`, `PlaceResults.tsx` y `MapAttribution.tsx`.
+3. **PR 14.3 (`feat/sprint-14-mobile-consistency`) — Pendiente:** paneles de herramientas (`RoutePlanner`, `TransitPanel`, `NearbyPlaces`, `MobilityResourcesPanel`) y pantallas secundarias (Avisos, Cuenta/Preferencias, Incidencias).
+4. **PR 14.4 (`feat/sprint-14-admin-refresh`) — Pendiente:** variables CSS AA y navegación adaptable en `apps/admin/src/styles.css` y `App.tsx`.
+
+## Evidencia del corte PR 14.1
+
+- **Ejecutado en local sobre `feat/sprint-14-design-tokens` (`6b60a5a`):**
+  - `npm run format:check` (`All matched files use Prettier code style!`).
+  - `npm run lint` (sin errores).
+  - `npm run typecheck` (correcto en los 4 workspaces: `@unimovil/admin`, `@unimovil/api`, `@unimovil/mobile`, `@unimovil/contracts`).
+  - `npm run test:ci`: `38` suites / `196` pruebas pasando (incluyendo contraste AA, tipografía, primitivos UI y banners semánticos).
+- **Pendiente:** `npm run admin:test`, `npm run admin:build`, `npm run export:web`, `npm run test:web` (`320 px` y `200 %`), recorrido manual de teclado y TalkBack/VoiceOver, cortes `PR 14.2`–`14.4` y aceptación del Product Owner.
 
 ## Restricciones y exclusiones
 
