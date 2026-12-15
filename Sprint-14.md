@@ -1,7 +1,7 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA (Plan propuesto)
 
-- **Estado:** La base visual 14.1 se integró mediante las PR #126 y #127. Los Developers han implementado 14.2–14.4 en tres ramas encadenadas sobre `41887c7`. La integración de estos cambios y la validación del Product Owner siguen pendientes. HU-100 conserva el estado de propuesta.
-- **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/e43cac4423c6f50581be16054431b95353fa1369/docs/iterations/sprint-14/README.md)
+- **Estado:** La base visual 14.1 se integró mediante las PR #126 y #127. El mapa y el buscador (14.2) se integraron en [#129](https://github.com/ddavid07/UniMovil/pull/129) y las pantallas secundarias (14.3) en [#130](https://github.com/ddavid07/UniMovil/pull/130). Quedan pendientes la integración de [14.4 (PR #131)](https://github.com/ddavid07/UniMovil/pull/131) y la validación del Product Owner. HU-100 conserva el estado de propuesta.
+- **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/5a21a8ac89ac23a60405c661463d1fae98623ce2/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
 ## Sprint Goal propuesto
@@ -22,14 +22,14 @@ Unificar el sistema visual de UniMovil hacia una interfaz cartográfica más lim
 
 ## Plan previsto (4 PRs pequeños)
 
-1. **PR 14.1 (`codex/sprint-14-design-tokens`) — Integrado en [#126](https://github.com/ddavid07/UniMovil/pull/126) y [#127](https://github.com/ddavid07/UniMovil/pull/127):** tokens AA en `apps/mobile/src/shared/theme.ts`, 5 primitivos + barrel + pruebas en `apps/mobile/src/shared/ui/` (`SurfaceCard.tsx`, `ActionButton.tsx`, `FilterChip.tsx`, `CollapsibleSection.tsx`, `ScreenShell.tsx`, `index.ts`, `ui-primitives.test.tsx`), `:focus-visible` y fondo `#f6f8fb` en `apps/mobile/src/styles/web.css`, y renovación visual de `StateBanner` (`apps/mobile/src/shared/errors/index.tsx` y `states.test.tsx`).
-2. **PR 14.2 (`codex/sprint-14-campus-map-refresh`) — Implementado en rama:** overlays y marcadores en `CampusMap.tsx` y `LeafletCampusMap.web.tsx`, cabecera y *Place Preview Card* en `CampusScreen.tsx`, `PlaceSearch.tsx`, `PlaceCategoryFilters.tsx`, `PlaceResults.tsx` y `MapAttribution.tsx`.
-3. **PR 14.3 (`codex/sprint-14-mobile-consistency`) — Implementado en rama:** paneles de herramientas (`RoutePlanner`, `TransitPanel`, `NearbyPlaces`, `MobilityResourcesPanel`) y pantallas secundarias (Avisos, Cuenta/Preferencias, Incidencias).
-4. **PR 14.4 (`codex/sprint-14-admin-refresh`) — Implementado en rama:** variables CSS AA y navegación adaptable en `apps/admin/src/styles.css` y `App.tsx`.
+1. **PR 14.1 (`feat/sprint-14-design-tokens`) — Integrado en [#126](https://github.com/ddavid07/UniMovil/pull/126) y [#127](https://github.com/ddavid07/UniMovil/pull/127):** tokens AA en `apps/mobile/src/shared/theme.ts`, 5 primitivos + barrel + pruebas en `apps/mobile/src/shared/ui/` (`SurfaceCard.tsx`, `ActionButton.tsx`, `FilterChip.tsx`, `CollapsibleSection.tsx`, `ScreenShell.tsx`, `index.ts`, `ui-primitives.test.tsx`), `:focus-visible` y fondo `#f6f8fb` en `apps/mobile/src/styles/web.css`, y renovación visual de `StateBanner` (`apps/mobile/src/shared/errors/index.tsx` y `states.test.tsx`).
+2. **PR 14.2 (`codex/sprint-14-campus-map-refresh`) — Integrado en [#129](https://github.com/ddavid07/UniMovil/pull/129):** Capas y marcadores en `CampusMap.tsx` y `LeafletCampusMap.web.tsx`, cabecera y *Place Preview Card* en `CampusScreen.tsx`, `PlaceSearch.tsx`, `PlaceCategoryFilters.tsx`, `PlaceResults.tsx` y `MapAttribution.tsx`.
+3. **PR 14.3 (`codex/sprint-14-mobile-consistency`) — Integrado en [#130](https://github.com/ddavid07/UniMovil/pull/130):** Paneles de herramientas (`RoutePlanner`, `TransitPanel`, `NearbyPlaces`, `MobilityResourcesPanel`) y pantallas secundarias (Avisos, Cuenta/Preferencias, Incidencias).
+4. **PR 14.4 (`codex/sprint-14-admin-refresh`) — [PR #131](https://github.com/ddavid07/UniMovil/pull/131):** Variables CSS AA y navegación adaptable en `apps/admin/src/styles.css` y `App.tsx`.
 
 ## Evidencia del corte PR 14.1
 
-- **Ejecutado en local sobre `codex/sprint-14-design-tokens` (`6b60a5a`):**
+- **Ejecutado en local sobre `feat/sprint-14-design-tokens` (`6b60a5a`):**
   - `npm run format:check` (`All matched files use Prettier code style!`).
   - `npm run lint` (sin errores).
   - `npm run typecheck` (correcto en los 4 workspaces: `@unimovil/admin`, `@unimovil/api`, `@unimovil/mobile`, `@unimovil/contracts`).
