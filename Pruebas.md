@@ -17,6 +17,10 @@ El proyecto separa las capas de verificación sin agregar resultados de corredor
 | **Smoke Web y matriz**            | `npm run test:web` · `npm run test:web:matrix`                     | Recorrido automatizado sobre `apps/mobile/dist/` en `1280 × 800`, `390 × 844` y `320 × 640` en Chromium y, mediante el job paralelo `web-browser-matrix` (`ADR-0024`), en Firefox y WebKit.                                                                                                 |
 | **Builds nativos CI**             | `.github/workflows/native-builds.yml`                              | Prebuild limpio + Gradle debug APK (`ubuntu-latest`) y prebuild limpio + CocoaPods + `xcodebuild` para simulador iOS (`macos-latest`) con evidencia sanitizada (`ADR-0024`).                                                                                                                |
 
+## Verificación del [Sprint 14](Sprint-14)
+
+El cliente público usa `npm run test:web:matrix`. Tras `npm run admin:build`, la orden `npm run test:admin-web` verifica la navegación administrativa en Chromium con sesiones simuladas. El control de permisos en el servidor se verifica por separado.
+
 ## Límites conocidos
 
 - **Validación del [Sprint 13](Sprint-13)**. En la [PR #117](https://github.com/ddavid07/UniMovil/pull/117) pasaron la matriz web, los builds de Android e iOS y el arranque en simulador iOS. Quedan pendientes los recorridos interactivos y las pruebas con TalkBack y VoiceOver.

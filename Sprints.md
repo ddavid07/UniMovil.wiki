@@ -26,4 +26,4 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 
 ## Planes propuestos (Sprint 14)
 
-- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; plan futuro pendiente de cierre del Sprint 13 y aprobación del PO).
+- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; 14.1 integrado y 14.2–14.4 en ramas, pendiente de aprobación del PO).
