@@ -21,7 +21,7 @@ El proyecto separa las capas de verificación sin agregar resultados de corredor
 
 El cliente público usa `npm run test:web:matrix`. Tras `npm run admin:build`, la orden `npm run test:admin-web` verifica la navegación administrativa en Chromium con sesiones simuladas. El control de permisos en el servidor se verifica por separado.
 
-En la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) se verificaron localmente 208 pruebas de Jest, nueve combinaciones de navegador y ventana y el recorrido de teclado con zoom real al 200 % en Chromium. Consulta las [pruebas, capturas y pasos de reproducción](https://github.com/ddavid07/UniMovil/blob/cd6d8fad285457b36fce63d0a6439f5c74eed53d/docs/iterations/sprint-14/verification.md). Faltan la revisión manual completa y las comprobaciones con TalkBack y VoiceOver.
+En la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) se verificaron localmente 208 pruebas de Jest, nueve combinaciones de navegador y ventana y el recorrido de teclado con zoom real al 200 % en Chromium. Consulta las [pruebas, capturas y pasos de reproducción](https://github.com/ddavid07/UniMovil/blob/9be4c5c658dc7c029a632ebf7b762f9b74b7cb08/docs/iterations/sprint-14/verification.md). Faltan la revisión manual completa y las comprobaciones con TalkBack y VoiceOver.
 
 ## Límites conocidos
 

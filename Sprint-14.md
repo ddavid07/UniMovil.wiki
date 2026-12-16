@@ -1,7 +1,7 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA (Plan propuesto)
 
 - **Estado:** La base visual 14.1 se integró mediante las PR #126 y #127. El mapa y el buscador (14.2) se integraron en [#129](https://github.com/ddavid07/UniMovil/pull/129) y las pantallas secundarias (14.3) en [#130](https://github.com/ddavid07/UniMovil/pull/130). La administración (14.4) se integró en [#131](https://github.com/ddavid07/UniMovil/pull/131). La [PR #133](https://github.com/ddavid07/UniMovil/pull/133) recoge las correcciones y las pruebas de teclado y zoom. Queda pendiente la validación del Product Owner. HU-100 conserva el estado de propuesta.
-- **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/cd6d8fad285457b36fce63d0a6439f5c74eed53d/docs/iterations/sprint-14/README.md)
+- **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/9be4c5c658dc7c029a632ebf7b762f9b74b7cb08/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
 ## Sprint Goal propuesto
@@ -40,7 +40,7 @@ Unificar el sistema visual de UniMovil hacia una interfaz cartográfica más lim
 
 Pasaron 208 pruebas de Jest, 26 de administración y 13 de scripts. El cliente público pasó en Chromium, Firefox y WebKit a 1280, 390 y 320 px. Se verificó el teclado en el cambio mapa/lista y en la navegación administrativa de Chromium con sesiones simuladas.
 
-Tras la integración, la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) corrige la activación de «Volver al campus», los filtros por teclado, la selección accesible en Avisos y el solapamiento del aviso de error del mapa. En la rama de seguimiento pasaron las nueve combinaciones de navegador y ventana. Se revisó el foco a zoom real del 200 % en Chromium con datos simulados. Consulta las [pruebas, capturas y pasos de reproducción](https://github.com/ddavid07/UniMovil/blob/cd6d8fad285457b36fce63d0a6439f5c74eed53d/docs/iterations/sprint-14/verification.md).
+Tras la integración, la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) corrige la activación de «Volver al campus», los filtros por teclado, la selección accesible en Avisos y el solapamiento del aviso de error del mapa. Se corrigió también el desplazamiento del mapa al pulsar un marcador. En la rama de seguimiento pasaron los 18 intentos de abrir el aviso a 320 px y las nueve combinaciones de navegador y ventana. Se revisó el foco a zoom real del 200 % en Chromium con datos simulados. Consulta las [pruebas, capturas y pasos de reproducción](https://github.com/ddavid07/UniMovil/blob/9be4c5c658dc7c029a632ebf7b762f9b74b7cb08/docs/iterations/sprint-14/verification.md).
 
 T8 sigue parcial. Faltan la revisión manual completa y la comprobación en Android con TalkBack y en iOS con VoiceOver. Las [compilaciones de main](https://github.com/ddavid07/UniMovil/actions/runs/49677484359) se registran por separado.
 

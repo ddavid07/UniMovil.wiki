@@ -26,4 +26,4 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 
 ## Planes propuestos (Sprint 14)
 
-- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/cd6d8fad285457b36fce63d0a6439f5c74eed53d/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; 14.1–14.4 integrados hasta [#131](https://github.com/ddavid07/UniMovil/pull/131), seguimiento en la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) y validación del PO pendiente).
+- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/9be4c5c658dc7c029a632ebf7b762f9b74b7cb08/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; 14.1–14.4 integrados hasta [#131](https://github.com/ddavid07/UniMovil/pull/131), seguimiento en la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) y validación del PO pendiente).
