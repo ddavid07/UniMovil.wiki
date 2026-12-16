@@ -1,6 +1,6 @@
 # Sprint 10 · Administración del catálogo y sus permisos
 
-- **Estado:** Corte backend y panel administrativo implementado en rama local (dos primeras responsabilidades de `Developers`: esquema, validación, permisos, auditoría, consultas consistentes y flujos de gestión con estados de error/carga/vacío). Queda pendiente la tercera responsabilidad (`T5`: consumo publicado en móvil y web público), la ejecución en Supabase CI y las comprobaciones nativas del Incremento completo.
+- **Estado:** Sprint cerrado y aceptado por el Product Owner tras integrar las PR #86, #87, #89 y #92; CI incluyó Supabase local y exportaciones. La validación nativa Android no se ejecutó y permanece registrada como excepción del Sprint.
 - **Documento detallado:** [`docs/iterations/sprint-10/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-10/README.md) · [`ADR-0020`](https://github.com/ddavid07/UniMovil/blob/main/docs/adr/0020-catalog-accessibility-health-and-account-governance.md).
 
 ## Historias tratadas en este corte
@@ -15,4 +15,4 @@
 
 - **Contratos y API:** `packages/contracts/src/{catalog,account-governance,incident-management}.ts`, migración Drizzle `0006`, servicios en `apps/api/src/{catalog,accounts}/`, ampliación e2e en `scripts/test-local-supabase.mjs` y **48 pruebas en 14 suites** (`npm run api:test`).
 - **Panel administrativo (`apps/admin`):** secciones **Catálogo**, **Accesibilidad**, **Estado de datos** y **Cuentas y roles** (solo `admin`) con estados de carga, error recuperable, vacío y vista previa pública; **16 pruebas en 5 suites** (`npm run admin:test`) + build Vite (`npm run admin:build`).
-- **Regresiones verificadas en local:** Prettier, `npm run lint`, `npm run typecheck` (4 workspaces) y `npm run test:ci` (**92 pruebas en 23 suites**). Pendientes: integración pública móvil/web (`T5`), ejecución e2e real de `test:local-supabase` en CI/Docker y validación de plataforma antes del cierre del Sprint.
+- **Verificación del incremento:** la PR #92 pasó los checks requeridos, incluido Supabase local y exportaciones. Los resultados detallados y la excepción nativa están en el [plan y cierre del Sprint 10](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-10/README.md).

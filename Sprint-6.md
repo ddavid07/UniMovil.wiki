@@ -11,7 +11,7 @@ Construir la plataforma backend con NestJS, PostgreSQL/PostGIS, Drizzle y Supaba
 
 - **HU-001**–**HU-006**: acceso público, cuentas, sesión, recuperación, perfil y baja.
 - **HU-014**, **HU-060**: ficha de lugar con favoritos privados persistentes entre sesiones.
-- **HU-090**–**HU-093**: protección de cuenta, autorización en servidor, privacidad y consulta de datos propios (`HU-092` abierta para preferencias persistentes).
+- **HU-090**–**HU-093**: protección de cuenta, autorización en servidor, privacidad y consulta de datos propios (`HU-092` completada en Sprint 12 con preferencias persistentes).
 
 ## Verificación y límites
 

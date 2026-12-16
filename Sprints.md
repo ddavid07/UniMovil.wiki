@@ -16,14 +16,12 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 | **8**  | Gestión de incidencias, panel `apps/admin` y auditoría (`HU-054`–`056`, `HU-077`, `HU-097`)                   | Cerrado (`30/11/2026`, `PR #65`–`#74`)                   | [Sprint 8](Sprint-8)   |
 | **9**  | Avisos y restricciones del campus (`HU-016`, `HU-057`–`059`)                                                  | Cerrado en `main` (`PR #75`, `#77`, `#78`)               | [Sprint 9](Sprint-9)   |
 | **10** | Administración de edificios, categorías, accesibilidad, salud y roles (`HU-070`, `071`, `073`, `075`, `076`)  | Cerrado (`02/12/2026`, exc. Android)                     | [Sprint 10](Sprint-10) |
-| **11** | Transporte manual, importador GTFS EMT y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`)            | Integrado en `main` (`#97`–`#100`, pend. cierre PO `T9`) | [Sprint 11](Sprint-11) |
+| **11** | Transporte manual, importador GTFS EMT y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`)            | Cerrado y aceptado (`12/12/2026`, CI #100; excepción nativa) | [Sprint 11](Sprint-11) |
 | **12** | Preferencias, rutas guardadas, enlaces compartidos e idioma (`HU-007`, `HU-017`, `HU-029`, `HU-061`–`066`)    | Cerrado (`12/12/2026`, PR `#109`, exc. nativa)           | [Sprint 12](Sprint-12) |
-| **13** | Resiliencia, accesibilidad transversal, matriz web y builds nativos (`HU-094`–`096`, `HU-098`)                | En curso (integradas #115, #116 y #117)                  | [Sprint 13](Sprint-13) |
+| **13** | Resiliencia, accesibilidad transversal y preparación de versión (`HU-094`–`096`, `HU-098`)                    | Cerrado por PO (`16/12/2026`, PR #134; criterios pendientes trazados) | [Sprint 13](Sprint-13) |
+| **14** | Pulido visual, mapa y accesibilidad (`HU-010`, `HU-095`, `HU-099`, `HU-100`)                                  | En curso: cortes 14.1–14.4 y seguimiento #133 integrados; T8 parcial | [Sprint 14](Sprint-14) |
 
 ## Seguimiento detallado
 
-- [Plan detallado del Sprint 13 en el repositorio](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-13/README.md).
-
-## Planes propuestos (Sprint 14)
-
-- [Sprint 14](Sprint-14) ([plan detallado](https://github.com/ddavid07/UniMovil/blob/9be4c5c658dc7c029a632ebf7b762f9b74b7cb08/docs/iterations/sprint-14/README.md)): pulido visual, tokens de diseño y accesibilidad AA (`HU-095`, refinamiento visual de `HU-010`/`HU-099` y propuesta `HU-100`; 14.1–14.4 integrados hasta [#131](https://github.com/ddavid07/UniMovil/pull/131), seguimiento en la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) y validación del PO pendiente).
+- [Plan del Sprint 13](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-13/README.md).
+- [Plan y estado del Sprint 14](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md), con evidencia de [pruebas y límites](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/verification.md).
