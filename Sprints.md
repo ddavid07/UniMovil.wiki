@@ -2,7 +2,7 @@
 
 El índice maestro, los planes detallados y la plantilla de iteración se mantienen en [`docs/iterations/`](https://github.com/ddavid07/UniMovil/tree/main/docs/iterations).
 
-## Sprints ejecutados y en curso
+## Sprints ejecutados
 
 | Sprint | Objetivo                                                                                                      | Estado                                                   | Ficha en Wiki          |
 | :----: | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ---------------------- |
@@ -19,7 +19,7 @@ El índice maestro, los planes detallados y la plantilla de iteración se mantie
 | **11** | Transporte manual, importador GTFS EMT y salud de fuentes (`HU-072`, `HU-074`, `HU-075`, `HU-080`)            | Cerrado y aceptado (`12/12/2026`, CI #100; excepción nativa) | [Sprint 11](Sprint-11) |
 | **12** | Preferencias, rutas guardadas, enlaces compartidos e idioma (`HU-007`, `HU-017`, `HU-029`, `HU-061`–`066`)    | Cerrado (`12/12/2026`, PR `#109`, exc. nativa)           | [Sprint 12](Sprint-12) |
 | **13** | Resiliencia, accesibilidad transversal y preparación de versión (`HU-094`–`096`, `HU-098`)                    | Cerrado por PO (`16/12/2026`, PR #134; criterios pendientes trazados) | [Sprint 13](Sprint-13) |
-| **14** | Pulido visual, mapa y accesibilidad (`HU-010`, `HU-095`, `HU-099`, `HU-100`)                                  | Integrado hasta #140. T8 parcial y aceptación pendiente | [Sprint 14](Sprint-14) |
+| **14** | Pulido visual, mapa y accesibilidad (`HU-010`, `HU-095`, `HU-099`, `HU-100`)                                  | Aceptado por PO (18/12/2026) con excepción; T8 parcial | [Sprint 14](Sprint-14) |
 
 ## Seguimiento detallado
 

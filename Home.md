@@ -17,7 +17,7 @@ UniMovil facilita la orientación y la movilidad por el Campus de Moncloa de la 
 
 - [Historias de Usuario](Historias-de-Usuario): 10 áreas funcionales (`HU-001`–`HU-100`), códigos `HU-XXX.n` e INVEST.
 - [Product Backlog](Product-Backlog): resumen de las 70 historias y enlace al backlog maestro.
-- [Índice de Sprints](Sprints): Sprints 1–13 cerrados y [Sprint 14](Sprint-14) en curso.
+- [Índice de Sprints](Sprints): Sprints 1–14 cerrados con sus límites y excepciones; el Sprint 14 mantiene verificaciones nativas pendientes.
 - [Pruebas y Calidad](Pruebas): batería de verificación por capas y acceso a la guía de demo RTF.
 - [Matriz de Trazabilidad](Trazabilidad): cobertura `HU ↔ criterios ↔ pruebas reales`.
 - [Memoria del proyecto](Memoria): guía de los 7 apartados de la memoria académica.

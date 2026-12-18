@@ -16,7 +16,7 @@ El inventario maestro, con orden, prioridad, estado, historias y evidencias, se 
 | Sprints 10–11 | 8 | Incrementos aceptados e integrados; las excepciones nativas constan en sus planes. |
 | Sprint 12 | 10 | Incremento aceptado; validación nativa exceptuada conforme al plan. |
 | Sprint 13 | 4 | `HU-094` completa; quedan criterios abiertos en `HU-095`, `HU-096` y `HU-098`. |
-| Sprint 14 | 1 | `HU-100` aprobada/refinada, prioridad media y orden 54; implementación integrada y aceptación final pendiente de T8. |
+| Sprint 14 | 1 | `HU-100` aprobada/refinada, prioridad media y orden 54; incremento aceptado con excepción. `HU-095.4` y la comprobación nativa de `HU-100.2` siguen abiertas. |
 | Fuera del horizonte actual | 3 | `HU-028`, `HU-078` y `HU-079`. |
 | **Total** | **70** | **359 criterios `HU-XXX.n`.** |
 

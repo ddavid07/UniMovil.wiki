@@ -9,5 +9,5 @@ La memoria completa y versionada junto al código se encuentra en [`docs/memory/
 3. **Gestión de riesgos:** relación con el [Plan RSGR](Plan-RSGR), riesgos cartográficos/datos externos y riesgos de proceso e integración.
 4. **Ingeniería de requisitos:** catálogo de 70 historias (`HU-001`–`HU-100`), criterios `HU-XXX.n`, análisis INVEST y Product Backlog.
 5. **Arquitectura y diseño:** monorepo (`apps/mobile`, `apps/api`, `apps/admin`, `packages/contracts`, `supabase/`), Expo/MapLibre/Leaflet, NestJS + Drizzle, datos OSM/EMT y toolchain Node `26.13.1`.
-6. **Registro de Sprints e incrementos:** síntesis verificable de los Sprints 1–13 cerrados y el Sprint 14 en curso, con límites y validaciones pendientes por incremento.
+6. **Registro de Sprints e incrementos:** síntesis verificable de los Sprints 1–14 cerrados por aceptación, con límites y validaciones pendientes por incremento.
 7. **Validación, conclusiones y límites vigentes:** separación estricta por suite/entorno, excepción iOS, `HU-024` abierta, ausencia de tiempo real EMT y uso local de Supabase con datos sintéticos.

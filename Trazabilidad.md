@@ -13,7 +13,7 @@ La matriz detallada de las **70 historias** y los **359 criterios únicos `HU-XX
 | Sprints 10–11 aceptados | 8 | [Sprints 10–11](Sprints) |
 | Sprint 12 aceptado | 10 | [Sprint 12](Sprint-12) |
 | Sprint 13 aceptado, con criterios abiertos | 4 | [Sprint 13](Sprint-13) |
-| Implementación integrada en Sprint 14 | 1 | HU-100 aprobada/refinada; T8 y aceptación final pendientes ([Sprint 14](Sprint-14)). |
+| Incremento aceptado en Sprint 14 | 1 | HU-100 aceptada con excepción limitada; `HU-095.4` y la comprobación nativa de `HU-100.2` permanecen abiertas ([Sprint 14](Sprint-14)). |
 | Fuera del horizonte actual | 3 | `HU-028`, `HU-078`, `HU-079`. |
 | **Total** | **70** | **359 criterios únicos** |
 
