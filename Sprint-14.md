@@ -1,6 +1,6 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA
 
-- **Estado:** Aceptado por el Product Owner el 18/12/2026 con excepción limitada. T1–T7 completadas; T8 sigue parcial porque no se han ejecutado TalkBack/VoiceOver ni la inspección nativa de mapa en dispositivos físicos. No consta que se celebraran una Sprint Review o retrospectiva.
+- **Estado:** Aceptado por el Product Owner el 18/12/2026 con excepción limitada. T1–T7 completadas; T8 sigue parcial porque no se han ejecutado TalkBack/VoiceOver ni la inspección nativa de mapa en dispositivos físicos. Los cinco integrantes validaron la retrospectiva final por videollamada.
 - **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
@@ -56,7 +56,7 @@ La [PR #142](https://github.com/ddavid07/UniMovil/pull/142) integró la preparac
 - **Causa y evidencia:** no había dispositivos físicos Android ni iOS disponibles. CI compiló Android y completó la instalación y el arranque en simulador iOS, pero eso no demuestra la experiencia interactiva de accesibilidad ni sustituye la revisión visual en los teléfonos.
 - **Riesgo aceptado para cerrar el Sprint:** puede haber problemas de foco/anuncios con lectores de pantalla o diferencias de legibilidad del mapa nativo. La decisión cierra el Sprint; no declara esos criterios cumplidos, conformidad WCAG completa ni autoriza distribución.
 - **Seguimiento:** completar y registrar el [recorrido en dispositivos](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/verification.md#recorrido-nativo-pendiente) antes de cerrar `HU-095.4` y `HU-100.2`.
-- **Ceremonias:** esta inspección y aceptación del PO no se registra como una Sprint Review del equipo o con stakeholders. No consta retrospectiva celebrada ni se atribuyen acuerdos o acciones a una sesión inexistente.
+- **Revisión y retrospectiva.** La aceptación del PO corresponde a la inspección del incremento. No consta una Sprint Review formal con las partes interesadas. Según confirmó Pedro Cespón, los cinco integrantes validaron la [retrospectiva final](https://github.com/ddavid07/UniMovil/blob/entrega-final-2026-final/docs/delivery/sprint-reviews-and-retrospectives.md) y el plan de mejora en videollamada.
 
 ## Restricciones y exclusiones
 
