@@ -22,4 +22,4 @@ El catálogo completo se mantiene en [`docs/requirements/user-stories/`](https:/
 - **Público:** consulta abierta de mapa, lugares, rutas, horarios GTFS, accesibilidad conocida e incidencias publicadas, sin registro ni ubicación obligatoria.
 - **Usuario registrado:** además gestiona perfil, favoritos, envío privado de incidencias con evidencias, seguimiento propio y confirmaciones (`HU-056`).
 - **Gestor:** revisa cola de incidencias, clasifica, asigna, transiciona estados y modera publicación desde `apps/admin`.
-- **Administrador:** además consulta la auditoría administrativa de solo lectura (`HU-077`) y gestionará roles y fuentes en Sprints 10–11.
+- **Administrador:** además consulta la auditoría administrativa de solo lectura (`HU-077`) y gestiona catálogo, accesibilidad, roles, fuentes y transporte/GTFS (Sprints 10–11).

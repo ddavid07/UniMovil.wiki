@@ -22,7 +22,11 @@
 
 - [Metodología de trabajo](https://github.com/ddavid07/UniMovil/blob/main/docs/methodology/README.md)
 - [Definition of Done](https://github.com/ddavid07/UniMovil/blob/main/docs/methodology/definition-of-done.md)
-- [Memoria del proyecto](https://github.com/ddavid07/UniMovil/blob/main/docs/memory/project-memory.md)
+- [Memoria técnica del proyecto](https://github.com/ddavid07/UniMovil/blob/main/docs/memory/project-memory.md)
+- [Entrega final y anexos (`docs/delivery`)](https://github.com/ddavid07/UniMovil/blob/main/docs/delivery/README.md)
+- [Memoria académica final (`final-report.md`)](https://github.com/ddavid07/UniMovil/blob/main/docs/delivery/final-report.md)
+- [Sprint Reviews y Retrospectiva final](https://github.com/ddavid07/UniMovil/blob/main/docs/delivery/sprint-reviews-and-retrospectives.md)
+- [Actas de reuniones (`docs/meetings`)](https://github.com/ddavid07/UniMovil/tree/main/docs/meetings)
 - [Decisiones de arquitectura (ADR)](https://github.com/ddavid07/UniMovil/tree/main/docs/adr)
 - [Desarrollo local](https://github.com/ddavid07/UniMovil/blob/main/docs/development/README.md)
 - [Fuentes de datos y atribuciones](https://github.com/ddavid07/UniMovil/blob/main/docs/development/data-sources.md)

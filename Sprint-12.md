@@ -9,4 +9,4 @@
 
 - `HU-064` usa buzón privado y notificaciones locales/de primer plano; no se adoptó push remoto ni entrega en segundo plano.
 - La validación nativa Android/iOS no se ejecutó y la excepción queda limitada a este Sprint.
-- **Verificación ejecutada durante el Sprint:** `npm run api:test` (`19 suites / 70 pruebas`), `npm run admin:test` (`7 suites / 22 pruebas`), `npm run test:ci` (`29 suites / 131 pruebas`), `npm run check:expo`, `npm run lint`, `npm run typecheck`, `export:android`, `export:ios`, `export:web` y `npm run test:web` en Chromium (`1280 × 800` y `390 × 844`).
+- **Verificación ejecutada en el cierre (`PR #109`):** `npm run api:test` (`20 suites / 77 pruebas`), `npm run admin:test` (`7 suites / 22 pruebas`), `npm run test:ci` (`32 suites / 138 pruebas`), `npm run check:expo`, `npm run lint`, `npm run typecheck`, `export:android`, `export:ios`, `export:web`, `npm run test:local-supabase` y `npm run test:web` en Chromium (`1280 × 800` y `390 × 844`).
