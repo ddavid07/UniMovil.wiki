@@ -35,6 +35,6 @@
 - [Matriz de Trazabilidad](Trazabilidad)
 - [Guía para empezar](Getting-Started)
 - [Flujo de desarrollo](Development-Workflow)
-- [Memoria del proyecto](Memoria)
+- [Memoria y entrega final](Memoria)
 - [Enlaces útiles](Useful-Links)
 - [Preguntas frecuentes](FAQ)

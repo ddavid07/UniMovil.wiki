@@ -20,7 +20,7 @@ UniMovil facilita la orientación y la movilidad por el Campus de Moncloa de la 
 - [Índice de Sprints](Sprints): Sprints 1–14 cerrados con sus límites y excepciones; el Sprint 14 mantiene verificaciones nativas pendientes.
 - [Pruebas y Calidad](Pruebas): batería de verificación por capas y acceso a la guía de demo RTF.
 - [Matriz de Trazabilidad](Trazabilidad): cobertura `HU ↔ criterios ↔ pruebas reales`.
-- [Memoria del proyecto](Memoria): guía de los 7 apartados de la memoria académica.
+- [Memoria y entrega final](Memoria) con los PDF de la memoria y los anexos, aportaciones del equipo y cobertura de pruebas.
 
 ## Guías técnicas y enlaces
 
