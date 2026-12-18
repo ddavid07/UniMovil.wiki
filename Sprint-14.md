@@ -1,6 +1,6 @@
 # Sprint 14 · Pulido visual, tokens de diseño y accesibilidad AA
 
-- **Estado:** Los cortes 14.1–14.4 están integrados mediante las PR #126, #127 y #129–#131; la corrección web adicional está en [#133](https://github.com/ddavid07/UniMovil/pull/133). El Product Owner aprobó y refinó HU-100 el 16/12/2026. T8 sigue parcial por los recorridos manuales de TalkBack y VoiceOver pendientes; no consta aceptación final del Sprint ni Sprint Review.
+- **Estado:** Integrado hasta la [PR #140](https://github.com/ddavid07/UniMovil/pull/140). T1–T7 completadas. T8 sigue parcial por los recorridos con TalkBack y VoiceOver. El Product Owner aprobó el alcance de HU-100 el 16/12/2026. La aceptación del resultado, la Review y la retrospectiva siguen pendientes.
 - **Documento detallado:** [`docs/iterations/sprint-14/README.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/README.md)
 - **Guía de diseño y tokens:** [`docs/development/ui-design-tokens.md`](https://github.com/ddavid07/UniMovil/blob/main/docs/development/ui-design-tokens.md)
 
@@ -46,7 +46,11 @@ Pasaron 208 pruebas de Jest, 26 de administración y 13 de scripts. El cliente p
 
 Tras la integración, la [PR #133](https://github.com/ddavid07/UniMovil/pull/133) corrige la activación de «Volver al campus», los filtros por teclado, la selección accesible en Avisos y el solapamiento del aviso de error del mapa. Se corrigió también el desplazamiento del mapa al pulsar un marcador. En la rama de seguimiento pasaron los 18 intentos de abrir el aviso a 320 px y las nueve combinaciones de navegador y ventana. Se revisó el foco a zoom real del 200 % en Chromium con datos simulados. Consulta las [pruebas, capturas y pasos de reproducción](https://github.com/ddavid07/UniMovil/blob/main/docs/iterations/sprint-14/verification.md).
 
-T8 sigue parcial. Falta completar la revisión manual en dispositivos y comprobar la interfaz nativa con TalkBack en Android y VoiceOver en iOS. La aceptación final del Sprint permanece pendiente. Las [compilaciones de main](https://github.com/ddavid07/UniMovil/actions/runs/49677484359) se registran por separado.
+## Preparación del cierre · 18/12/2026
+
+La [PR #136](https://github.com/ddavid07/UniMovil/pull/136) mejoró los mensajes de la interfaz. La [PR #140](https://github.com/ddavid07/UniMovil/pull/140) completó las pantallas secundarias y la auditoría de tipografía y contraste. En `dce6df8` pasaron la [CI web](https://github.com/ddavid07/UniMovil/actions/runs/50277630865), las [compilaciones nativas](https://github.com/ddavid07/UniMovil/actions/runs/50277630787) y [CodeQL](https://github.com/ddavid07/UniMovil/actions/runs/50277630864).
+
+La [PR #142](https://github.com/ddavid07/UniMovil/pull/142) documenta el [balance del incremento](https://github.com/ddavid07/UniMovil/blob/9661551322fa59994af01b8a2f2a07076929a632/docs/iterations/sprint-14/README.md#incremento-y-cierre) y el [recorrido pendiente en dispositivos](https://github.com/ddavid07/UniMovil/blob/9661551322fa59994af01b8a2f2a07076929a632/docs/iterations/sprint-14/verification.md#recorrido-nativo-pendiente). HU-095.4 sigue abierta en móvil. El Product Owner debe decidir si espera a las pruebas o acepta el incremento con una excepción expresa.
 
 ## Restricciones y exclusiones
 
